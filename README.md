@@ -2,7 +2,7 @@
 
 A personal music player for iPhone, installed to the home screen from Safari. It's built with plain HTML, CSS and JavaScript and hosted on GitHub Pages.
 
-**Open it:** <https://kaitoz69.github.io/encore/>
+**Open it:** <https://kaitozein.github.io/encore/>
 
 ## What it does
 
